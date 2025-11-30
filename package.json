@@ -2,7 +2,7 @@
   "name": "gemini-chat-bot-server",
   "version": "1.0.0",
   "description": "Chatbot server using Google AI Studio API",
-  "main": "dist/index.js",
+  "main": "index.js",
   "type": "module",
   "scripts": {
     "dev": "node --watch src/index.js",
